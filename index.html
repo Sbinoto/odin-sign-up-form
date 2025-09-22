@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <div class="main">
+
+        <div class="image">
+            <div class="odin">
+                <img src="./assets/odin-lined.png">
+                <div>ODIN</div>
+            </div>
+
+            <div class="credit">Photo by <a href="https://unsplash.com/photos/25xggax4bSA" target="_blank"
+                    rel="noopener noreferrer">Halle West on Unsplash</a></div>
+        </div>
+
+        <form class="signup" action="" method="post">
+
+            <div class="header">
+                <p>This is not a real online service. You know you need this in your
+                    life to help you realize your deepest dreams. Sign up now to get started.
+                </p>
+                <div>You know you want to.</div>
+            </div>
+
+            <section class="controlfield">
+                <div class="legend">Let's do this!</div>
+
+                <div class="input">
+                    <label for="fname">FIRST NAME</label>
+                    <input required type="text" id="fname" minlength="1">
+                </div>
+
+                <div class="input">
+                    <label for="lname">LAST NAME</label>
+                    <input required type="text" id="lname" minlength="1">
+                </div>
+
+                <div class="input">
+                    <label for="email">EMAIL</label>
+                    <input required type="email" id="email">
+                </div>
+                
+                <div class="input">
+                    <label for="phone">PHONE NUMBER</label>
+                    <input required type="tel" id="phone">
+                </div>
+
+                <div class="input">
+                    <label for="password">PASSWORD</label>
+                    <input required type="password" minlength="8" id="password">
+                </div>
+
+                <div class="input">
+                    <label for="repassword">CONFIRM PASSWORD</label>
+                    <input required type="password" id="repassword">
+                </div>
+
+            </section>
+
+            <button type="submit" class="submitbtn">Create Account</button>
+
+            <div>Already have an account? <a class="login">Log in</a></div>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
